@@ -5,5 +5,3 @@
 // 3. Paste your Gemini key between the quotes, in config.js only.
 //
 // .gitignore lists config.js, so Git will never commit it. Check with: git status
-
-const GEMINI_KEY = "paste-your-key-here";
